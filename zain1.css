@@ -1,0 +1,384 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    background-image: url(bg-zain.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.4);
+    background-blend-mode: darken;
+}
+.header{
+    display: flex;
+    position: fixed;
+    width: 100%;
+    justify-content: space-around;
+    padding: 15px;
+    background-color: black;
+    z-index: 1;
+}
+.name{
+    display: inline-block;
+    width: 85px;
+    height: 45px;
+    margin-top: 10px;
+}
+.name img{
+    width: 100%;
+}
+.menu ul{
+    padding-top: 10px;
+}
+.menu ul li{
+    display: inline-block;
+    margin: 5px;
+    padding: 7px;
+    font-size: 12px;
+    position: relative;
+}
+.menu ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.menu ul li a:hover{
+    color: rgb(196 155 102);
+}
+.intro{
+    padding: 180px 10px 183px 10px;
+    text-align: center;
+}
+.welcome{
+    color: white;
+    padding: 3px;
+    font-size: 35px;
+}
+.hobby{
+    color: white;
+    margin-top: 14px;
+    font-size: 30px;
+}
+.logos{
+    margin: 10px;
+    margin-top: 50px;
+    display: inline-block;
+    border-radius: 30px;
+    background-color: rgba(148, 138, 138, 0.151);
+}
+.logos a i{
+    padding: 15px 20px 15px 20px;
+    text-decoration: none;
+    color: #fff;
+    transition: 0.3s;
+}
+.logos a i:hover{
+    color: rgb(196 155 102);
+}
+.wave{
+    padding-top: 175px;
+    position: relative;
+}
+svg{
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+}
+.info-inside{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 100px;
+}
+.mypic{
+    width: 400px;
+}
+.mypic img{
+    width: 100%;
+}
+.my-details{
+    padding-left: 100px;
+}
+.my-details h6{
+    padding: 15px 15px 15px 0px;
+    text-transform: uppercase;
+    font-size: 18px;
+}
+.comp-name{
+    display: inline-block;
+    background-color: rgb(196 155 102);
+    color: #fff;
+    text-transform: uppercase;
+    padding: 15px;
+    font-size: 25px;
+}
+.my-details h4{
+    padding: 15px 15px 15px 0px;
+    font-size: 20px;
+}
+.my-details p{
+    padding: 12px 12px 12px 0px;
+    font-size: 20px;
+}
+.button1{
+    display: inline-block;
+    border-radius: 30px;
+    padding: 12px 30px 12px 30px;
+    margin: 10px;
+    background-color: rgb(196 155 102);
+}
+.button1 a{
+    text-decoration: none;
+    color: #fff;
+}
+.button1:hover > a{
+    color: rgb(196 155 102);
+}
+.button1:hover{
+    background-color: #fff;
+    border:1px solid rgb(196 155 102);
+}
+#button2{
+    border: 1px solid rgb(196 155 102);
+    background-color: #fff;
+}
+#button2 a{
+    color: rgb(196 155 102);
+}
+.my-services{
+    padding: 0px;
+    background-color: rgb(247 247 247);
+}
+.my-services h2{
+    text-align: center;
+    font-size: 60px;
+    padding: 20px;
+    font-weight: 900;
+    color: #ccc;
+}
+.all-container{
+    display: flex;
+    justify-content: space-evenly;
+    justify-content: space-around;
+    padding: 70px;
+    text-align: center;
+}
+.inside-container{
+    padding: 60px 10px 60px 10px;
+    margin-top: 20px;
+    margin-bottom: 70px;
+    background-color: #fff;
+}
+.inside-container:hover .inside-logo{
+    color: #fff;
+    background-color: rgb(196 155 102);
+}
+.inside-container h5{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+.inside-container p{
+    margin-top: 15px;
+    font-size: 15px;
+    padding: 5px;
+    color: rgb(150 150 150);
+}
+.inside-logo{
+    display: inline-block;
+    width: 60px;
+    font-size: 50px;
+    text-align: center;
+    color: rgb(196 155 102);
+    background-color: rgb(247 247 247);
+    border-radius: 30px;
+    padding: 15px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+.my-portfolio h2{
+    text-align: center;
+    font-size: 60px;
+    padding: 20px;
+    font-weight: 900;
+    color: #ccc;
+}
+.anchor{
+    text-align: center;
+    padding: 20px;
+}
+.button3{
+    display: inline;
+    border-radius: 30px;
+    padding: 12px 20px 12px 20px;
+    margin: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+.button3 a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: black;
+}
+.pictures{
+    display: flex;
+    padding: 40px;
+    justify-content: space-evenly;
+}
+.pic1{
+    width: 550px;
+    margin: 20px;
+}
+.pic1 img{
+    width: 100%;
+    border-radius: 10px;
+}
+#watch-pic{
+    width: 220px;
+    margin-left: 50px;
+    display: inline-block;
+}
+#women-pic{
+    width: 220px;
+    display: inline-block;
+}
+.blog{
+    background-color: rgb(247 247 247);
+}
+.blog h2{
+    text-align: center;
+    font-size: 60px;
+    padding: 20px;
+    font-weight: 900;
+    color: #ccc;
+}
+.blog-div{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 100px 10px 100px 10px;
+}
+.in-blogdiv{
+    position: relative;
+}
+.img-div{
+    width: 370px;
+}
+.img-div img{
+    width: 100%;
+    border-radius: 5px;
+}
+.over-imgdiv{
+    position: absolute;
+    top: 200px;
+    left: 0px;
+    padding: 15px;
+}
+.over-imgdiv h5{
+    color: rgb(196 155 102);
+    font-size: 15px;
+    margin: 10px;
+    text-transform: uppercase;
+}
+.over-imgdiv p{
+    font-size: 30px;
+    color: #fff;
+    margin: 10px;
+}
+.over-imgdiv a{
+    color: #fff;
+    text-decoration: none;
+    margin: 10px;
+    display: none;
+}
+.contact h2{
+    text-align: center;
+    font-size: 60px;
+    padding: 20px;
+    font-weight: 900;
+    color: #ccc;
+}
+.info-login{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 43px;
+    padding: 43px;
+}
+.inform1{
+    padding: 10px;
+}
+.inform1 h5{
+    color: rgb(196 155 102);
+    font-size: 15px;
+    margin: 10px;
+    text-transform: uppercase;
+}
+.inform1 p{
+    margin: 10px;
+}
+.inform1 p a{
+    text-decoration: none;
+    color: black;
+}
+.login-form{
+    padding: 20px;
+}
+.input{
+    background-color: rgb(247 247 247);
+    border-radius: 30px;
+    padding: 8px;
+    padding-right: 30px;
+    padding-left: 15px;
+    margin: 5px;
+    margin-top: 10px;
+}
+#subject{
+    padding-right: 263px;
+}
+#message{
+    padding: 8px 277px 100px 15px;
+}
+.submit-button{
+    display: inline-block;
+    border-radius: 30px;
+    padding: 12px 30px 12px 30px;
+    margin: 20px;
+    background-color: rgb(196 155 102);
+    float: right;   
+}
+.submit-button a{
+    text-align: center;
+    text-decoration: none;
+    color: #fff;
+}
+.footer{
+    background-color: rgb(247 247 247);
+    text-align: center;
+}
+.footer h1{
+    text-align: center;
+    font-size: 40px;
+    padding: 6px;
+    font-weight: bold;
+    color: black;
+}
+.footer p{
+    text-transform: uppercase;
+    padding: 10px;
+    color: rgb(170 170 170);
+}
+.last-logo{
+    display: inline-block;
+    width: 30px;
+    font-size: 25px;
+    text-align: center;
+    background-color: rgb(196 155 102);
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+.last-logo a{
+    color: #fff;
+}
